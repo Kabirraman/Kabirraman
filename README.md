@@ -103,7 +103,7 @@ A knowledge-graph-driven RAG platform that ingests technical content from blogs 
 </details>
 
 <details>
-<summary><strong>02 / Campus Study Spot Finder</strong> — Location-Based Study Space Discovery</summary>
+<summary><strong>02 / Ledger flow Finder</strong> — Agent based Finance recovery framework</summary>
 
 <br>
 
@@ -153,17 +153,6 @@ IIIT Pune
 
 **Social Media Head · Trishna Cultural Fest**  
 IIIT Pune
-
----
-
-## Achievements
-
-| | |
-|:---:|:---|
-| **150+** | LeetCode problems solved |
-| **2★** | CodeChef |
-| **94%** | CBSE Class X |
-| **90.6%** | CBSE Class XII |
 
 ---
 
