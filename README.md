@@ -158,21 +158,6 @@ IIIT Pune
 
 
 
-## Coding Profiles
-
-<p align="center">
-  <a href="https://leetcode.com/u/Kabir_Aman/">
-    <img src="https://img.shields.io/badge/LeetCode-150%2B-18151F?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
-  </a>
-  <a href="https://www.geeksforgeeks.org/profile/kabiramagx7s">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-18151F?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks"/>
-  </a>
-  <a href="https://www.codechef.com/users/kabir_aman">
-    <img src="https://img.shields.io/badge/CodeChef-2%E2%98%85-18151F?style=for-the-badge&logo=codechef&logoColor=A78BFA" alt="CodeChef"/>
-  </a>
-</p>
-
----
 
 ## Education
 
