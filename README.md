@@ -1,191 +1,165 @@
+<!-- Profile README for github.com/Kabirraman -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=AMAN&fontSize=52&fontColor=ffffff&fontAlignY=35&animation=fadeIn&gradient=0:0F0B1F,50:21153F,100:0F0B1F" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>Software Engineer · AI Engineer</strong>
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:172554,100:0E7490&height=175&section=header&text=AMAN&fontSize=62&fontColor=FFFFFF&fontAlignY=37&animation=fadeIn" width="100%" alt="Aman"/>
 
-<p align="center">
-  Building intelligent software systems at the intersection of AI and engineering.
-</p>
+  <h3>Software Engineer &nbsp;·&nbsp; AI Engineer</h3>
+  <p>Building intelligent systems with thoughtful engineering.</p>
+  <p><sub>IIIT Pune &nbsp;·&nbsp; Pune, India</sub></p>
 
-<p align="center">
-  <a href="https://github.com/Kabirraman">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kabir-aman-b8b73333b">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:kabiraman72600@gmail.com">Email</a>
-</p>
+  <a href="https://www.linkedin.com/in/kabir-aman-b8b73333b">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:kabiraman72600@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email"/>
+  </a>
+  <a href="https://github.com/Kabirraman?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-0B1120?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Repositories"/>
+  </a>
 
-<p align="center">
-  <sub>⌖ Pune, India</sub>
-</p>
+</div>
 
----
+## About me
 
-## About
+I'm a Computer Science and Engineering undergraduate at **IIIT Pune (2023–2027)**, working at the intersection of software engineering, applied AI, and data intelligence.
 
-I'm a Computer Science and Engineering undergraduate at **IIIT Pune**, focused on software engineering and AI.
+My interests span AI agents, LLM applications, retrieval-augmented generation, backend systems, and full-stack development. I enjoy turning complex problems into usable products, with an emphasis on clean architecture, reliable workflows, grounded outputs, and measurable results.
 
-I build **AI-powered software systems** with a particular interest in **AI agents, LLM applications, RAG architectures, and backend engineering**.
+- **AI engineering:** Agentic workflows, RAG, knowledge graphs, LLM integration and evaluation
+- **Software engineering:** Backend architecture, REST APIs, authentication, databases and system design
+- **Data intelligence:** Process mining, analytics, predictive modelling and decision-support systems
 
-My approach is product-oriented: understand the problem, design the system, and build something reliable enough to be useful beyond a prototype.
+## Featured projects
 
-**Focus:** `AI Engineering` · `AI Agents` · `LLMs` · `RAG` · `Backend Engineering` · `Full-Stack Development`
+### [Refyn](https://github.com/Kabirraman/Refyn)
+**AI-powered code intelligence & modernization workbench**
 
----
+A local-first platform for analysing legacy repositories and preparing reviewable modernization candidates using evidence-grounded AI workflows.
 
-## Stack
+- Static code analysis across five languages using Tree-sitter and language-specific scanners.
+- LangGraph-based modernization workflow with deterministic checks, isolated candidates, revision-scoped approval and a Python runtime-verification protocol; saved-candidate runtime evidence is pending.
 
-### Languages
+`Python` `FastAPI` `LangGraph` `Gemini` `Tree-sitter` `PostgreSQL` `Next.js`
+
+### [Nivora](https://github.com/Kabirraman/Nivora)
+**Procurement process intelligence & decision-support platform**
+
+A process mining and analytics workbench that reconstructs procurement histories, identifies bottlenecks, evaluates controls and estimates automation opportunities from event logs.
+
+- Analysed a documented BPI 2019 sample of **500,003 events** across **78,543 purchase items**, with process discovery, conformance and evidence-aware auditing.
+- Integrated statistical analysis, predictive evaluation, grounded Gemini advisory and Power BI exports; all **12,375 reconciliation checks** passed on the documented benchmark.
+- Extends an open-source procure-to-pay process mining toolkit, with attribution documented in the repository.
+
+`Python` `FastAPI` `DuckDB` `PM4Py` `scikit-learn` `PostgreSQL` `Next.js` `Power BI`
+
+### [LedgerFlow](https://github.com/Kabirraman/LedgerFlow)
+**Agent-based revenue recovery operating system**
+
+A multi-agent platform for detecting at-risk revenue, diagnosing payment failures, planning interventions and verifying recovery outcomes.
+
+- Four-agent workflow with policy enforcement, deterministic fallback, human approval and audit trails.
+- Payment integration in sandbox/test mode and simulation-based comparison of recovery strategies.
+
+`Go` `PostgreSQL` `Next.js` `Gemini` `Razorpay` `Docker`
+
+### [DevBrain](https://github.com/Kabirraman/DevBrain)
+**Developer knowledge intelligence platform**
+
+A knowledge-graph-driven learning platform that converts technical content into searchable concepts, relationships and personalized learning insights.
+
+- Gemini-powered concept and relationship extraction, interactive knowledge graphs and contextual AI mentoring.
+- Natural-language resource search, roadmap-based learning-gap detection and JWT-authenticated Go APIs.
+
+`Go` `Gin` `PostgreSQL` `Gemini` `Next.js` `React Flow`
+
+### [Inkling](https://github.com/Kabirraman/InkLing)
+**Adaptive RAG document chat platform**
+
+A document intelligence platform that dynamically routes questions across uploaded PDFs, live web search and model knowledge.
+
+- LangGraph routing, multi-document retrieval with FAISS and page-level citations for document-grounded answers.
+- Persistent chat history, source-route transparency, latency and token tracking, and conversation export.
+
+`Python` `FastAPI` `LangGraph` `FAISS` `Gemini` `MongoDB` `Next.js`
+
+### [VyapaarAI](https://github.com/Kabirraman/VyapaarAi)
+**AI-enabled retail management & business intelligence**
+
+A full-stack retail platform combining inventory, billing, customer management and business analytics in one workspace.
+
+- Retail dashboard, product and stock management, customer records and billing workflows.
+- AI insights, stock prediction and sales analytics interfaces backed by REST APIs.
+
+`React` `TypeScript` `Node.js` `Express` `MongoDB` `Gemini`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,cpp,java,js,c&theme=dark" alt="Languages"/>
+  <a href="https://github.com/Kabirraman?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
 
-### Frameworks
+## Technical toolkit
 
-<p>
-  <img src="https://skillicons.dev/icons?i=gin,nextjs,react,tailwind,fastapi,nodejs&theme=dark" alt="Frameworks"/>
-</p>
+<table>
+  <tr>
+    <td width="22%"><strong>Languages</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=go,python,cpp,java,ts,js,c&theme=dark" alt="Go, Python, C++, Java, TypeScript, JavaScript, C"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & APIs</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=gin,fastapi,nodejs,express&theme=dark" alt="Gin, FastAPI, Node.js, Express"/>
+      <br/><sub>REST APIs · JWT · API design</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI & Data</strong></td>
+    <td>
+      <code>LangGraph</code> <code>LangChain</code> <code>Gemini</code> <code>RAG</code> <code>FAISS</code> <code>pgvector</code> <code>PM4Py</code> <code>scikit-learn</code> <code>DuckDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" alt="Next.js, React, Tailwind CSS"/>
+      <br/><sub>React Flow · Recharts · Responsive UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase&theme=dark" alt="PostgreSQL, MongoDB, MySQL, SQLite, Supabase"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Dev tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,aws&theme=dark" alt="Docker, Git, GitHub, GitHub Actions, AWS"/>
+    </td>
+  </tr>
+</table>
 
-### AI / LLM
+## Experience & leadership
 
-<p>
-  <img src="https://img.shields.io/badge/RAG-18151F?style=flat-square&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/Adaptive_RAG-18151F?style=flat-square&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/AI_Agents-18151F?style=flat-square&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/Agentic_Workflows-18151F?style=flat-square&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/LangChain-18151F?style=flat-square&logo=chainlink&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/LangGraph-18151F?style=flat-square&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/Gemini_API-18151F?style=flat-square&logo=google&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/Knowledge_Graphs-18151F?style=flat-square&logoColor=A78BFA"/>
-</p>
+**Web Development Intern** — PerfumeBooth  
+Full-stack e-commerce development, including voucher and rewards workflows, reusable frontend components and API integration.
 
-### Databases & Infrastructure
+**Horizon** — IIIT Pune  
+Co-Head, Media House & Photography Club
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,aws,git,github&theme=dark" alt="Databases and Infrastructure"/>
-</p>
-
-<p>
-  <code>pgvector</code>
-  <code>FAISS</code>
-  <code>REST APIs</code>
-  <code>JWT</code>
-  <code>React Flow</code>
-</p>
-
----
-
-## Selected Work
-
-<details>
-<summary><strong>01 / DevBrain</strong> — AI-Powered Developer Knowledge Intelligence Platform</summary>
-
-<br>
-
-**Go · Gin · Next.js · PostgreSQL · pgvector · Gemini 2.5 Flash**
-
-A knowledge-graph-driven RAG platform that ingests technical content from blogs and PDFs into a searchable developer knowledge base.
-
-- Designed automated ingestion pipelines for technical content.
-- Built an agentic knowledge-graph workflow using Gemini.
-- Extracted **28+ technical concepts** and mapped **59+ relationships**.
-- Visualized knowledge relationships using React Flow.
-- Implemented semantic search using PostgreSQL + pgvector.
-- Built an AI Mentor with personalized learning-gap detection.
-- Secured **15+ REST API endpoints** with JWT authentication.
-- Structured the backend around a modular Go architecture.
-
-</details>
-
-<details>
-<summary><strong>02 / Ledger flow Finder</strong> — Agent based Finance recovery framework</summary>
-
-<br>
-
-**Next.js · PostgreSQL · Prisma · LangChain · Gemini · Google Maps/Places API · NextAuth · Cloudinary**
-
-A full-stack platform for discovering and rating campus study spaces using structured attributes and natural-language search.
-
-- Designed a **5-entity relational schema** covering Spot, Rating, Photo, Building, and User.
-- Enabled discovery and rating of **20+ study spots**.
-- Built a LangChain + Gemini agent that converts natural-language queries into structured database filters.
-- Added review-grounded rankings with plain-language explanations.
-- Integrated Google Places API (New) Text Search for location ingestion.
-- Used `googlePlaceId` to deduplicate imported locations.
-- Seeded study locations across **9+ campus buildings**.
-- Implemented session-based authentication using NextAuth + Google OAuth.
-- Added browser-side photo uploads using Cloudinary.
-
-</details>
-
-<details>
-<summary><strong>03 / Inkling</strong> — Adaptive RAG Document Chat Platform</summary>
-
-<br>
-
-**Next.js · Tailwind CSS · FastAPI · LangGraph · Gemini API · FAISS · MongoDB**
-
-An adaptive RAG document-chat platform using an agentic workflow to route queries across multiple knowledge sources.
-
-- Built a routing-agent workflow using LangGraph.
-- Classified queries across **3 sources**: indexed documents, live web search, and Gemini's own knowledge.
-- Instrumented response latency and token usage for cost and reliability monitoring.
-- Implemented page-level source citations for approximately **100% of RAG-generated responses**.
-- Supported multi-PDF retrieval through a FAISS vector index.
-- Built the interface using Next.js + Tailwind CSS.
-- Persisted session history using MongoDB.
-
-</details>
-
----
-
-## Leadership
-
-**Co-Head · Horizon Club**  
-IIIT Pune
-
-`Leadership` · `Teamwork` · `Communication` · `Problem-Solving` · `Creative Thinking`
-
-**Social Media Head · Trishna Cultural Fest**  
-IIIT Pune
-
----
-
-
-
+**Trishna** — IIIT Pune  
+Social Media Head, Cultural Fest
 
 ## Education
 
 **Indian Institute of Information Technology, Pune**  
-B.Tech. Computer Science and Engineering · 2023–2027  
-
-**B.N.S D.A.V Public School**  
-CBSE Class XII · 2022 · **90.6%**
-
-**B.N.S D.A.V Public School**  
-CBSE Class X · 2020 · **94%**
+B.Tech. in Computer Science and Engineering · 2023–2027
 
 ---
 
-## Connect
-
-<p align="center">
-  <a href="mailto:kabiraman72600@gmail.com">
-    <img src="https://img.shields.io/badge/Email-18151F?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kabir-aman-b8b73333b">
-    <img src="https://img.shields.io/badge/LinkedIn-18151F?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Kabirraman">
-    <img src="https://img.shields.io/badge/GitHub-18151F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>Building intelligent software systems with thoughtful engineering.</sub>
-</p>
+<div align="center">
+  <p><strong>Let's build something meaningful.</strong></p>
+  <p><a href="mailto:kabiraman72600@gmail.com">Get in touch</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/kabir-aman-b8b73333b">Connect on LinkedIn</a></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:172554,100:0E7490&height=75&section=footer" width="100%" alt=""/>
+</div>
